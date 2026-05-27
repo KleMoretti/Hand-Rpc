@@ -1,0 +1,2 @@
+public class RpcResponse {
+}
